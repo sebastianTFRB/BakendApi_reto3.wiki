@@ -109,7 +109,3 @@ El sistema ejecuta el siguiente flujo:
 5. Asigna property_id, zona preferida, presupuesto y categoría del lead.
 6. La agencia visualiza el lead clasificado y priorizado.
 
----
-
-## Estructura del Proyecto
-
